@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ovwm",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ovwm",
+  "parent":{
+    "name":"Enemy",
+    "path":"folders/Enemy.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

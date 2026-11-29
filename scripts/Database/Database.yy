@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Database",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Database",
+  "parent":{
+    "name":"Enemy",
+    "path":"folders/Enemy.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

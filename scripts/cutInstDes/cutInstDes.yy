@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"cutInstDes",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"cutInstDes",
+  "parent":{
+    "name":"FiveD",
+    "path":"FiveD.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

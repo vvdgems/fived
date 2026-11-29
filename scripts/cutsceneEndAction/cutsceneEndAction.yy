@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"cutsceneEndAction",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"cutsceneEndAction",
+  "parent":{
+    "name":"FiveD",
+    "path":"FiveD.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

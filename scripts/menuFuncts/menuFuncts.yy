@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"menuFuncts",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"menuFuncts",
+  "parent":{
+    "name":"Enemy",
+    "path":"folders/Enemy.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

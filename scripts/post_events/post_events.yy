@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"post_events",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"post_events",
+  "parent":{
+    "name":"FiveD",
+    "path":"FiveD.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

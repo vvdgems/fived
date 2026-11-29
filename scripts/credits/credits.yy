@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"credits",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"credits",
+  "parent":{
+    "name":"FiveD",
+    "path":"FiveD.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

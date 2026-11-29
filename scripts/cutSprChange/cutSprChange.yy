@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"cutSprChange",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"cutSprChange",
+  "parent":{
+    "name":"FiveD",
+    "path":"FiveD.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

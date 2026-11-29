@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CutPlaySnd",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CutPlaySnd",
+  "parent":{
+    "name":"FiveD",
+    "path":"FiveD.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

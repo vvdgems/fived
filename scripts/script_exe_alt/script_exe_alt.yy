@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"script_exe_alt",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"script_exe_alt",
+  "parent":{
+    "name":"FiveD",
+    "path":"FiveD.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

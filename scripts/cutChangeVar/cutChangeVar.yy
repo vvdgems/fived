@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"cutChangeVar",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"cutChangeVar",
+  "parent":{
+    "name":"FiveD",
+    "path":"FiveD.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

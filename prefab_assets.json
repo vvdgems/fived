@@ -1,0 +1,49 @@
+{
+  "Version": "1.0",
+  "assets": [
+    {
+      "export": 2,
+      "name": "fnt_csans"
+    },
+    {
+      "export": 2,
+      "name": "obj_cat"
+    },
+    {
+      "export": 2,
+      "name": "obj_clicker_star"
+    },
+    {
+      "export": 2,
+      "name": "obj_exit"
+    },
+    {
+      "export": 2,
+      "name": "obj_mouse"
+    },
+    {
+      "export": 2,
+      "name": "obj_pc"
+    },
+    {
+      "export": 2,
+      "name": "snd_meow"
+    },
+    {
+      "export": 2,
+      "name": "spr_browser"
+    },
+    {
+      "export": 2,
+      "name": "spr_star"
+    },
+    {
+      "export": 2,
+      "name": "spr_visitors"
+    },
+    {
+      "export": 2,
+      "name": "spr_welcome"
+    }
+  ]
+}

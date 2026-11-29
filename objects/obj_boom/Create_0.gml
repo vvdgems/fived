@@ -1,0 +1,1 @@
+screen_shake(2,20);

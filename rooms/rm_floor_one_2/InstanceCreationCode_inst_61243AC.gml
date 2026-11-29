@@ -1,0 +1,3 @@
+target_room = rm_floor_one_3;
+target_x = 13;
+target_y = 50;

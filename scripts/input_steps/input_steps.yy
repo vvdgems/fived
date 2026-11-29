@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"input_steps",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"input_steps",
+  "parent":{
+    "name":"FiveD",
+    "path":"FiveD.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"cutWait",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"cutWait",
+  "parent":{
+    "name":"FiveD",
+    "path":"FiveD.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"xpStuff",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"xpStuff",
+  "parent":{
+    "name":"Enemy",
+    "path":"folders/Enemy.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

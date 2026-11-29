@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"cutMoveObj",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"cutMoveObj",
+  "parent":{
+    "name":"FiveD",
+    "path":"FiveD.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"cutInstanceCreate",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"cutInstanceCreate",
+  "parent":{
+    "name":"FiveD",
+    "path":"FiveD.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

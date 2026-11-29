@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BattleFuncts",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BattleFuncts",
+  "parent":{
+    "name":"sprites",
+    "path":"folders/sprites.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
